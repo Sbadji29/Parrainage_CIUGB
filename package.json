@@ -1,0 +1,16 @@
+{
+  "name": "parrainage-ugb",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Plateforme de parrainage du Club Informatique UGB",
+  "scripts": {
+    "install:all": "node scripts/install-all.cjs",
+    "dev": "node scripts/dev.cjs",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "seed": "npm --prefix backend run seed",
+    "migrate:local-json": "npm --prefix backend run migrate:local-json"
+  }
+}
